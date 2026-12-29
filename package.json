@@ -1,0 +1,17 @@
+{
+  "description": "VEGAM \u2014 full-stack e-commerce store, 200 products (React + Express + MongoDB)",
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  },
+  "name": "vegam-store",
+  "private": true,
+  "scripts": {
+    "build": "npm run build --prefix client",
+    "dev": "concurrently \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
+    "install:all": "npm install && npm install --prefix server && npm install --prefix client",
+    "seed": "npm run seed --prefix server",
+    "start": "npm start --prefix server",
+    "gen:fallback": "node scripts/generate-client-fallback.js"
+  },
+  "version": "1.0.0"
+}
